@@ -2,6 +2,8 @@
 
 Senior full-stack developer in Istanbul, working at Rightyon. For more than 10 years I have built web, mobile and cloud products. Now I focus on AI-first products and open source.
 
+<a href="https://github.com/sponsors/halilkilicarslan"><img src="assets/sponsor.svg" alt="Sponsor my work" width="196" height="40"></a>
+
 ## Open source
 
 **[Türkiye Deprem Haritası](https://turkeyearthquakemap.app)** · [code](https://github.com/halilkilicarslan/turkeyearthquakemap)<br>
@@ -20,4 +22,4 @@ Java, Spring Boot, TypeScript, Vue, React, React Native, SwiftUI, Node.js, Postg
 
 ## Contact
 
-[halilkilicarslan.com](https://halilkilicarslan.com) · [LinkedIn](https://linkedin.com/in/hkilicarslan) · [X](https://x.com/__hk7) · [hello@halilkilicarslan.com](mailto:hello@halilkilicarslan.com) · [Sponsor](https://github.com/sponsors/halilkilicarslan)
+[halilkilicarslan.com](https://halilkilicarslan.com) · [LinkedIn](https://linkedin.com/in/hkilicarslan) · [X](https://x.com/__hk7) · [hello@halilkilicarslan.com](mailto:hello@halilkilicarslan.com)
