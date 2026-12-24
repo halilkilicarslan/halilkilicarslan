@@ -2,15 +2,12 @@
 
 Senior full-stack developer in Istanbul, working at Rightyon. For more than 10 years I have built web, mobile and cloud products. Now I focus on AI-first products and open source.
 
-## Projects
+## Open source
 
 **[Türkiye Deprem Haritası](https://turkeyearthquakemap.app)** · [code](https://github.com/halilkilicarslan/turkeyearthquakemap)<br>
-Interactive 3D map of earthquakes in Türkiye: active faults, 103 deadly earthquakes since 1900 and a five minute documentary. Open source, built with three.js.
+Interactive 3D map of earthquakes in Türkiye: active faults, 103 deadly earthquakes since 1900 and a five minute documentary. Built with three.js.
 
 <a href="https://turkeyearthquakemap.app"><img src="https://turkeyearthquakemap.app/cover.jpg" alt="3D map of Türkiye with the North and East Anatolian faults glowing orange" width="720"></a>
-
-**[Oscorpex](https://github.com/halilkilicarslan/oscorpex)**<br>
-A team of 12 AI agents that plans, builds, tests and reviews software. Node.js, PostgreSQL, React.
 
 ## Products I have worked on
 
